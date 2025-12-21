@@ -1,10 +1,8 @@
 # Hi 👋, I'm Khanh from Vietnam!
----
 
--💻 A high school student | Self-taught dev 
--🌱 Currently learning **C, ESP32,OpenGL**
--🚀 Interested in **low-level programming & game development**
-
+💻 A high school student | Self-taught dev 
+🌱 Currently learning **C, ESP32,OpenGL**
+🚀 Interested in **low-level programming & game development**
 ---
 
 ## 🛠️ Tech Stack
