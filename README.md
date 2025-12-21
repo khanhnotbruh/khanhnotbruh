@@ -5,6 +5,7 @@
 🌱 Currently learning **C, IDF-ESP, OpenGL**
 
 🚀 Interested in **low-level programming & game development**
+
 ---
 
 ## 🛠️ Tech Stack
