@@ -1,14 +1,15 @@
 # Hi 👋, I'm Khanh from Vietnam!
 
 💻 A high school student | Self-taught dev 
-🌱 Currently learning **C, ESP32,OpenGL**
+
+🌱 Currently learning **C, IDF-ESP, OpenGL**
+
 🚀 Interested in **low-level programming & game development**
 ---
 
 ## 🛠️ Tech Stack
 - **Languages:** C, Python, Lua
-- **Embedded:** ESP32, FreeRTOS
-- **Tools:** Git, GitHub, VS Code, Neovim
+- **IDE:**       Neovim
 
 ---
 
