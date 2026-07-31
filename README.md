@@ -19,7 +19,7 @@
   
 ---
 
-## 📫 Contact
+## Contact
 - Discord : ***khanhnotbruh***
 - Facebook: [@khanh](https://www.facebook.com/khanh.trong.tran.2024)
   
