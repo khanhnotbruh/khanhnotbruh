@@ -1,4 +1,4 @@
-#Hello?
+# Hello?
 
 - currently a high school student
 + im very interested in **low-level programming & game development**
