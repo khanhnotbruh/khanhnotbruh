@@ -1,15 +1,12 @@
-# Hi , I'm Khanh from Vietnam!
+#Hello?
 
-- A high school student | Self-taught dev 
-
-+ Currently learning **C, IDF-ESP, OpenGL**
-
-+ Interested in **low-level programming & game development**
+- currently a high school student
++ im very interested in **low-level programming & game development**
 
 ---
 
 ##  Tech Stack
-- **Languages:** C, Python, Lua
+- **Languages:** C, C++, Python, Lua
 - **IDE:**       Neovim
 
 ---
