@@ -1,7 +1,7 @@
 # Hello?
 
-- currently a high school student
-+ im very interested in **low-level programming & game development**
+- Im curently a high schooler who is:
++ very passionate in *low-level programming*
 
 ---
 
@@ -12,12 +12,11 @@
 ---
 
 ##  Current Projects
-- musicli
+- clitify
   
 ---
 
 ## Contact
-- Discord : ***khanhnotbruh***
 - Facebook: [@khanh](https://www.facebook.com/khanh.trong.tran.2024)
   
 ---
